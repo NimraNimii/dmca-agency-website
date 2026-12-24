@@ -22,7 +22,7 @@ Before purchasing, distributing, or using the template commercially:
 
 **Important:** `THIRD_PARTY_NOTICES.md` is an inventory of license metadata from `package-lock.json`. It is not a substitute for the actual upstream license texts, copyright notices, or attribution materials that may need to accompany a distributed release.
 
-The seller must complete the Licensor identity and contact placeholders in `LICENSE.md` and obtain appropriate legal review before offering the license to customers.
+The Licensor identity and contact details have been populated. Before offering the license to customers, the seller must complete the governing-law and venue arrangements, purchase and refund terms, applicable legal disclosures, and appropriate legal review.
 
 ## Requirements
 
@@ -56,13 +56,13 @@ Optional contact and social links can remain empty.
 
 ### Production domain
 
-Create a root `.env.local` file:
+Copy `.env.example` to a new root `.env.local` file:
 
 ```env
 NEXT_PUBLIC_SITE_URL=https://your-real-domain.com
 ```
 
-Replace the example with the actual website domain.
+Replace the placeholder with your actual HTTPS website origin. Keep `.env.local` private; it is excluded from Git and the release package.
 
 Set the same variable in the production hosting environment. Public environment variables are incorporated into the application build, so rebuild after changing the production domain.
 
@@ -133,7 +133,7 @@ npm run start -- -p 3002
 - [ ] Complete a production build.
 - [ ] Test on desktop and mobile.
 - [ ] Verify metadata, sitemap, and contact links.
-- [ ] Complete the Licensor identity and contact details in `LICENSE.md`.
+- [x] Complete the Licensor identity and contact details in `LICENSE.md`.
 - [ ] Review the commercial license and obtain appropriate legal approval.
 - [ ] Review third-party license texts and include required notices in the release.
 

@@ -1,9 +1,9 @@
 # Commercial Single-Website License
 
 **Template:** Digital Protection Agency Website Template  
-**Template version:** 0.1.0  
+**Template version:** 0.1.1
 **License type:** Commercial, single-buyer, single-website license  
-**Licensor:** [Insert the legal name or business name of the template owner]
+**Licensor:** Nimra Rasheed
 
 Copyright in the original template materials is retained by the Licensor. This license grants the purchaser limited permission to use those materials under the terms below. It does not transfer ownership of the original template.
 
@@ -38,11 +38,15 @@ Except where applicable law or a third-party license expressly permits otherwise
 
 - Resell, lease, sublicense, publish, or redistribute the original template or a substantially reusable version of it.
 - Offer the template, source code, or substantially similar source-code package as a competing website template, theme, starter kit, boilerplate, or downloadable product.
-- Share the source code only to the extent reasonably necessary with a developer or hosting provider engaged under Section 2, or with the single client for whom the permitted website is developed, subject to the confidentiality, use, and single-website restrictions in this license. Disclosures required by applicable law or an applicable third-party license are also permitted. The Licensee must not otherwise publish, sell, sublicense, or redistribute the original template or a substantially reusable version of its source code.
 - Use one license to create multiple unrelated production websites.
 - Claim ownership of the Licensor's pre-existing template, design system, or reusable source materials.
 - Remove copyright or ownership notices from the Licensor's original materials where those notices are present.
 - Use the template for unlawful activity or in a way that infringes another person's rights.
+
+
+Limited source-code sharing is permitted only to the extent reasonably necessary with a developer or hosting provider engaged under Section 2, or with the single client for whom the permitted website is developed.
+Such sharing remains subject to the confidentiality, use, and single-website restrictions in this license. Disclosures required by applicable law or an applicable third-party license are also permitted.
+This permission does not authorize otherwise publishing, selling, sublicensing, or redistributing the original template or a substantially reusable version of its source code.
 
 For a single-client project, the Licensee may provide the client with the customized website and the access reasonably required to operate it. This does not grant the client a right to extract, resell, redistribute, or reuse the original template as a separate product or for another unrelated website.
 
@@ -107,17 +111,10 @@ This agreement is the license governing the original template materials supplied
 
 If a provision is found unenforceable, the remaining provisions continue to apply to the extent permitted by law.
 
-The governing law, venue, Licensor identity, consumer rights, refund terms, and other mandatory legal requirements must be addressed in the seller's purchase terms and any applicable written agreement. Nothing in this document removes statutory rights that cannot lawfully be waived.
+The governing law, venue, consumer rights, refund terms, and other mandatory legal requirements must be addressed in the seller's purchase terms and any applicable written agreement. Nothing in this document removes statutory rights that cannot lawfully be waived.
 
 ## 10. Acceptance
 
 By purchasing, downloading, or using the original template, the Licensee acknowledges that the Licensee has read and agrees to the applicable license terms, to the extent permitted by applicable law.
 
 ---
-
-**Licensor details to complete before commercial distribution**
-
-- Legal/business name: [Insert Licensor name]
-- Contact email: [Insert business contact email]
-- Purchase reference or order ID: [Retain with the buyer's license record]
-- Governing law and venue: [Specify in reviewed purchase terms]

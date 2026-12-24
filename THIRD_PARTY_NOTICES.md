@@ -484,6 +484,237 @@ The lockfile can contain optional, platform-specific, and transitive packages th
 - Package metadata is not a substitute for inspecting the upstream license files and notices. Some packages may provide additional copyright, attribution, or patent notices.
 - The installed `node_modules` directory is not a complete source of truth for all lockfile packages because optional platform-specific packages may not be installed on this machine.
 
+## Sharp and prebuilt libvips licensing
+
+Next.js 16.5.3 declares `sharp` as an optional dependency. The project source was inspected for direct Sharp imports and API calls; none were identified at the time of this review.
+
+The template distribution does not include `node_modules` or prebuilt Sharp binaries. Buyers install dependencies using the supplied lockfile and package manager. Depending on the installation platform, npm may obtain optional Sharp and libvips platform packages.
+
+The relevant package versions recorded in this project's lockfile are:
+
+- `sharp`: 0.35.6
+- `@img/sharp-*`: 0.35.6
+- `@img/sharp-libvips-*`: 1.3.5
+
+The package metadata contains different license expressions. In particular, libvips packages declare `LGPL-3.0-or-later`, while some platform-specific Sharp packages declare combined Apache and LGPL expressions.
+
+The upstream Sharp/libvips project provides additional licensing context:
+
+- Sharp's prebuilt libvips packaging documentation states that the shared libraries in its tarballs are distributed under various licenses compatible with Apache 2.0.
+- The upstream package README files identify the bundled third-party libraries and their respective licenses.
+- The Sharp/libvips maintainer has explained that users of the prebuilt binaries should comply with Apache 2.0 and do not need to consider LGPL compliance for that prebuilt-binary consumption model.
+
+References:
+
+- Sharp installation documentation: https://sharp.pixelplumbing.com/install/
+- Sharp/libvips upstream repository: https://github.com/lovell/sharp-libvips
+- Upstream third-party notices: https://github.com/lovell/sharp-libvips/blob/main/THIRD-PARTY-NOTICES.md
+- Maintainer licensing clarification: https://github.com/lovell/sharp-libvips/issues/3565
+
+These references document upstream licensing information; they are not a substitute for reviewing the exact package versions and actual files used in a particular distribution or deployment.
+
+This template's source ZIP does not itself redistribute the Sharp platform binaries. Anyone separately redistributing an application bundle containing those binaries should preserve and review the applicable upstream license and attribution materials for that distribution.
+
+## Font Awesome icon attribution
+
+This template uses the following Font Awesome Free brand icons through the `react-icons/fa` React component set:
+
+- `FaWhatsapp`
+- `FaInstagram`
+- `FaFacebookF`
+
+**Attribution:** Font Awesome Free 5.15.4 by `@fontawesome` — https://fontawesome.com
+
+**Icon artwork license:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+**Font Awesome license information:** https://fontawesome.com/license/free.
+
+The `react-icons` package is separately distributed under the MIT license. That package license does not replace the license applicable to the underlying Font Awesome icon artwork.
+
+These brand icons are used only to identify the respective services. Their inclusion does not imply sponsorship, affiliation, or endorsement by WhatsApp, Instagram, Facebook, or their trademark owners. Brand names and logos remain the property of their respective owners.
+
+## Direct icon package license texts
+
+The following license texts are reproduced from the installed package license files corresponding to the versions recorded in package-lock.json.
+
+### lucide-react 1.94.0 - ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+### Feather-derived icons included in the Lucide license file - MIT License
+
+The installed Lucide license identifies the following icons as derived from
+the Feather project. The package license includes this separate notice:
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+### react-icons 5.7.0 - MIT License
+
+Copyright 2018 kamijin_fanta <kamijin@live.jp>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Geist Sans and Geist Mono font licensing
+
+The application uses Geist Sans and Geist Mono through the `next/font/google` API in `src/app/layout.tsx`. The fonts are requested with Latin subsets and are self-hosted by Next.js as part of the application build.
+
+The source template ZIP does not include separately downloaded Geist font binaries. When a buyer builds the application, Next.js retrieves the configured font files and includes the resulting font assets in the application output.
+
+Both Geist Sans and Geist Mono are distributed under the SIL Open Font License, Version 1.1 (OFL-1.1).
+
+Font copyright attribution:
+
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+The complete upstream license text follows.
+
+### SIL Open Font License Version 1.1
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+PREAMBLE
+
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the
+Font Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Upstream references:
+
+- Google Fonts Geist OFL: https://github.com/google/fonts/blob/main/ofl/geist/OFL.txt
+- Geist project: https://github.com/vercel/geist-font
+- Geist project README: https://github.com/vercel/geist-font/blob/main/readme.md
+- SIL Open Font License: https://openfontlicense.org
+
+The OFL permits bundling and distributing the fonts with software, including commercial software, subject to its conditions. The font files themselves must not be sold separately. Any redistributed font software must retain the applicable copyright notice and OFL license. Modified font versions must comply with the Reserved Font Name and other OFL conditions.
+
 ## Where to obtain authoritative notices
 
 For each dependency, consult the exact package version recorded in `package-lock.json`, its npm registry package page, and the corresponding upstream repository. Preserve and distribute license texts and notices whenever the applicable license requires it.
